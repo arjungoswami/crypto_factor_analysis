@@ -208,3 +208,8 @@ __marimo__/
 data/btcusd_1-min_data.csv
 notebooks/.DS_Store
 notebooks/.DS_Store
+.idea/crypto_factor_analysis.iml
+.idea/inspectionProfiles/profiles_settings.xml
+.idea/misc.xml
+.idea/modules.xml
+.idea/vcs.xml
